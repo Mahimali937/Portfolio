@@ -8,7 +8,7 @@ const Timeline = () => {
       title: "NineDot Energy | Software Engineer Intern",
       description: [
         "Deployed a <b>Python</b> ETL pipeline on <b>GCP Cloud Run</b> to ingest Fieldwire RFI data into Airtable, enabling document tracking across <b>100+</b> active construction projects",
-        "Architected a <b>GCP Pub/Sub</b> event-driven webhook system replacing <b>9</b> fragile <b>JavaScript</b> Airtable automations across <b>2</b> pipelines, eliminating <b>100%</b> of silent failures with automatic retry and DLQ handling",
+        "Architected a <b>GCP Pub/Sub</b> event-driven webhook system, replacing <b>9</b> fragile <b>JavaScript</b> Airtable automations across <b>2</b> pipelines, eliminating <b>100%</b> of silent failures with automatic retries and DLQ handling",
         "Provisioned Pub/Sub infrastructure and Cloud Run triggers using <b>Terraform</b>, implementing Cloud Monitoring Slack alerts and cutting failure investigation time by <b>5+ hours</b> weekly"
       ],
       expanded: false,
@@ -42,7 +42,7 @@ const Timeline = () => {
       description: [
         "Designed a <b>Clipboard API</b> using <b>JavaScript, HTML,</b> and <b>CSS</b>, eliminating manual copying tasks in internal network documentation, and conserving <b>80+ hours</b> per year for team members",
         "Developed a <b>PowerShell</b> script to check for <b>100+</b> broken links and created a detailed <b>CSV report</b> with <b>Excel</b>, refining site navigation and saving <b>150+ hours</b> of maintenance time annually",
-        "Enforced <b>Git</b> protocols for <b>version control</b> and <b>code review</b> practices, preventing <b>$1,000</b> in annual costs from deployment errors",
+        "Enforced <b>Git</b> protocols for <b>version control</b> and <b>code review</b> practices, preventing <b>$5,000</b> in annual costs from deployment errors",
         "Streamlined network troubleshooting by reducing <b>12 hours</b> of team effort on critical issues through identifying and labeling unlabeled circuits, configuring <b>Cisco routers</b> and <b>static routing</b> using <b>PuTTY</b>, and applying <b>OSI model principles</b>",
         "Selected from a pool of <b>50+</b> individuals as <b>Harlem YMCA Bai</b> intern for Con Edison"
       ],
